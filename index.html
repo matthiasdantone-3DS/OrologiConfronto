@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confronto Orologi - Catalogo e comparazione</title>
+<meta name="description" content="Confronta orologi per prezzo, misure e caratteristiche. Migliori scelte per fascia di prezzo.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1>Confronto Orologi</h1>
+    <p class="subtitle">Catalogo, filtri, confronto fianco a fianco e migliori scelte per fascia di prezzo.</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="filters" aria-label="Filtri di ricerca">
+    <div class="filters-row">
+      <input type="search" id="searchInput" placeholder="Cerca marca o modello..." aria-label="Cerca">
+      <select id="priceFilter" aria-label="Fascia di prezzo">
+        <option value="all">Tutte le fasce</option>
+        <option value="under200">Sotto 200 €</option>
+        <option value="200-500">200 - 500 €</option>
+        <option value="500-1000">500 - 1000 €</option>
+        <option value="over1000">Oltre 1000 €</option>
+      </select>
+      <select id="sizeFilter" aria-label="Misura cassa">
+        <option value="all">Tutte le misure</option>
+        <option value="small">Sotto 38 mm</option>
+        <option value="medium">38 - 42 mm</option>
+        <option value="large">Oltre 42 mm</option>
+      </select>
+      <select id="movementFilter" aria-label="Movimento">
+        <option value="all">Tutti i movimenti</option>
+        <option value="Quarzo">Quarzo</option>
+        <option value="Automatico">Automatico</option>
+        <option value="Solare">Solare</option>
+      </select>
+      <select id="brandFilter" aria-label="Marca">
+        <option value="all">Tutte le marche</option>
+      </select>
+    </div>
+    <p class="results-count" id="resultsCount"></p>
+  </section>
+
+  <section class="catalog" aria-label="Catalogo orologi">
+    <div class="grid" id="catalogGrid"></div>
+  </section>
+
+  <section class="compare-section" aria-label="Confronto">
+    <div class="compare-header">
+      <h2>Confronto</h2>
+      <p>Seleziona da 2 a 3 orologi con la casella "Confronta" e premi il pulsante.</p>
+      <button id="compareBtn" class="btn btn-primary" disabled>Confronta selezionati (0)</button>
+      <button id="clearCompareBtn" class="btn btn-secondary">Pulisci selezione</button>
+    </div>
+    <div id="compareTableWrap" class="compare-table-wrap"></div>
+  </section>
+
+  <section class="best-section" aria-label="Migliori scelte per fascia di prezzo">
+    <h2>Migliori scelte per fascia di prezzo</h2>
+    <div class="grid best-grid" id="bestGrid"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Dati indicativi a scopo informativo. Prezzi in euro, possono variare.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="best.js"></script>
+<script src="compare.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
